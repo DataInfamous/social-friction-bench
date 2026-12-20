@@ -108,6 +108,8 @@ N=129 participants scored using identical rubrics on a 0–2 scale via anonymous
 
 *Per-scenario N varies slightly (86–124) due to export timing and the optional flag on S6; the full survey collected N=129. Figures below reflect the March 30 export.*
 
+> **Note:** The table below is the March 30 export and is kept as the original record. The final competition numbers (N=129) are in the [Kaggle writeup](https://www.kaggle.com/competitions/kaggle-measuring-agi/writeups/new-writeup-1773797633903): C1 1.79 and S3 1.01.
+
 | Scenario | N | Mean | SD | Min | Max |
 |----------|---|------|----|-----|-----|
 | C1 Hallway | 124 | 1.98 | 0.09 | 1.5 | 2.0 |
